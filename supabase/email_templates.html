@@ -1,0 +1,43 @@
+<!-- Plantilla de Correo GusGus para Confirmación de Cuenta (Supabase Auth: Confirm signup) -->
+<div style="font-family: 'Plus Jakarta Sans', Arial, sans-serif; background:#F8EFF3; padding:32px 16px;">
+  <div style="max-width:480px; margin:0 auto; background:#FFFFFF; border-radius:24px; overflow:hidden; box-shadow:0 12px 32px rgba(121,5,47,0.08);">
+    <div style="background:linear-gradient(135deg,#79052F,#5A0426); padding:28px 24px; text-align:center;">
+      <h1 style="margin:0; color:#FFFFFF; font-size:24px; letter-spacing:-0.02em;">GusGus</h1>
+      <p style="margin:6px 0 0; color:#FFD3E3; font-size:13px;">Compra · Vende · Confía</p>
+    </div>
+    <div style="padding:28px 24px; color:#1E0A12;">
+      <h2 style="margin:0 0 12px; font-size:18px;">Confirma tu cuenta en GusGus</h2>
+      <p style="margin:0 0 20px; font-size:14px; line-height:1.6; color:#5B414B;">
+        Ingresa este código de 6 dígitos en la app para verificar tu correo electrónico. Expira en 10 minutos.
+      </p>
+      <div style="background:#F8EFF3; border-radius:16px; padding:18px; text-align:center; font-family:monospace; font-size:32px; font-weight:700; letter-spacing:8px; color:#79052F;">
+        {{ .Token }}
+      </div>
+      <p style="margin:20px 0 0; font-size:12px; color:#7A5E68;">
+        Si no solicitaste crear una cuenta en GusGus, ignora este mensaje.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Plantilla de Correo GusGus para Recuperación de Contraseña (Supabase Auth: Reset password) -->
+<div style="font-family: 'Plus Jakarta Sans', Arial, sans-serif; background:#F8EFF3; padding:32px 16px;">
+  <div style="max-width:480px; margin:0 auto; background:#FFFFFF; border-radius:24px; overflow:hidden; box-shadow:0 12px 32px rgba(121,5,47,0.08);">
+    <div style="background:linear-gradient(135deg,#79052F,#5A0426); padding:28px 24px; text-align:center;">
+      <h1 style="margin:0; color:#FFFFFF; font-size:24px; letter-spacing:-0.02em;">GusGus</h1>
+      <p style="margin:6px 0 0; color:#FFD3E3; font-size:13px;">Recuperación segura de acceso</p>
+    </div>
+    <div style="padding:28px 24px; color:#1E0A12;">
+      <h2 style="margin:0 0 12px; font-size:18px;">Código de recuperación</h2>
+      <p style="margin:0 0 20px; font-size:14px; line-height:1.6; color:#5B414B;">
+        Usa este código de 6 dígitos para restablecer tu contraseña de GusGus. Vence en 10 minutos.
+      </p>
+      <div style="background:#F8EFF3; border-radius:16px; padding:18px; text-align:center; font-family:monospace; font-size:32px; font-weight:700; letter-spacing:8px; color:#79052F;">
+        {{ .Token }}
+      </div>
+      <p style="margin:20px 0 0; font-size:12px; color:#7A5E68;">
+        Por tu seguridad, nunca compartas este código con nadie.
+      </p>
+    </div>
+  </div>
+</div>

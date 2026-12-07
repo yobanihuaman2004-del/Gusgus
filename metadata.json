@@ -1,0 +1,6 @@
+{
+  "name": "GusGus",
+  "description": "Intermediario de pagos protegidos con pruebas fotográficas. Compra · Vende · Confía.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
